@@ -39,9 +39,10 @@
       notFound: (cmd) => [[`Comando no encontrado: ${cmd}. Escribe `, hl("ayuda"), "."]],
       loading: "Cargando proyectos…",
       loadError: "No pude cargar los proyectos. Míralos en:",
-      chips: ["sobre-mi", "servicios", "proyectos", "habilidades", "contacto", "cv"],
+      chips: ["ahora", "sobre-mi", "experiencia", "habilidades", "proyectos", "contacto", "cv"],
       help: [
         [hl("Comandos disponibles:")],
+        ["  ahora         ", dim("mi puesto actual")],
         ["  sobre-mi      ", dim("quién soy")],
         ["  servicios     ", dim("lo que puedo hacer por tu negocio")],
         ["  proyectos     ", dim("mis proyectos más recientes")],
@@ -54,12 +55,13 @@
       ],
       about: [
         [hl("Mariano Roberto Rac Noguera")],
-        ["🎓 Estudiante de Ingeniería en Ciencias y Sistemas — USAC (7mo semestre)"],
-        ["💼 Desarrollador freelance y agente de ventas con ", link("TechnoMaya", "https://technomaya.dev/")],
-        ["🤝 Mentor — The Church of Jesus Christ of Latter-day Saints"],
+        ["📊 Cloud Data Analyst en IntouchCX ", dim("(desde el 11 de diciembre de 2026)")],
+        ["🎓 Estudiante de Ingeniería en Ciencias y Sistemas — USAC (8.º semestre)"],
+        ["💼 Desarrollador freelance con ", link("TechnoMaya", "https://technomaya.dev/")],
+        ["🗄️ SQL · NoSQL · BigQuery · GCP · BI · Looker · Tableau · Big Data"],
         ["🌎 Español nativo · Inglés avanzado (B2–C1) · Miskitu intermedio"],
         ["🏅 Reconocimiento a la excelencia académica — USAC (2 veces)"],
-        [dim("Me gusta aprender de cada equipo y convertir ideas en software que funciona.")],
+        [dim("Convierto datos en decisiones y también construyo software full stack.")],
       ],
       services: [
         [hl("Servicios")],
@@ -75,14 +77,17 @@
       ],
       experience: [
         [hl("Experiencia")],
-        ["2026 — hoy   Desarrollador freelance & Agente de Ventas · TechnoMaya"],
-        ["2026 — hoy   Mentor · The Church of Jesus Christ of Latter-day Saints"],
-        ["2024 — 2026  Executive Assistant, Team Lead & Volunteer Mentor"],
-        [dim("             liderazgo de operaciones para más de 150 colaboradores")],
-        ["2023         Educador de Matemática y Física · El Castaño Bilingual School"],
+        [hl("dic 2026 — hoy"), "  Cloud Data Analyst · IntouchCX  ", dim("← puesto actual")],
+        ["mar 2026 — hoy  Desarrollador freelance & Agente de Ventas · TechnoMaya"],
+        ["may — dic 2026  Mentor · The Church of Jesus Christ of Latter-day Saints"],
+        ["mar — jul 2026  Educador de Matemática y Física · Colegio Bilingüe El Castaño"],
+        [dim("                también de enero a octubre de 2023")],
+        ["2024 — 2026     Executive Assistant, Team Lead & Volunteer Mentor"],
+        [dim("                lideré a más de 150 colaboradores y potencié su rendimiento con KPI")],
       ],
       skills: [
         [hl("Habilidades")],
+        ["Datos y BI   ", hl("SQL · NoSQL · análisis de datos · BI · BigQuery · GCP · Looker · Tableau · Big Data")],
         ["Lenguajes    ", dim("Python · Java · Go · Rust · C · C++ · JavaScript/TypeScript · PHP · x86")],
         ["Web          ", dim("HTML & CSS · React · Angular · Express · Tailwind")],
         ["Datos        ", dim("SQL · SQL Server · triggers · vistas · PostgreSQL · MongoDB · Oracle")],
@@ -101,6 +106,15 @@
         ["📄 ", link("Descargar mi CV (PDF)", ROOT + "assets/cv/CV_Mariano_Rac_ES_Foto.pdf")],
         ["🤖 ", link("CV ATS (PDF)", ROOT + "assets/cv/CV_Mariano_Rac_ES_ATS.pdf")],
       ],
+      now: [
+        [hl("Ahora mismo")],
+        ["📊 Cloud Data Analyst · ", hl("IntouchCX"), dim("  (desde el 11 de diciembre de 2026, remoto)")],
+        ["   Analizo datos en Google Cloud: SQL en BigQuery, modelos de BI"],
+        ["   y tableros en Looker y Tableau para decisiones de la operación."],
+        [dim("   Stack: SQL · NoSQL · BigQuery · GCP · Looker · Tableau · Big Data")],
+        ["🎓 8.º semestre de Ingeniería en Ciencias y Sistemas — USAC"],
+        ["💼 Proyectos freelance con TechnoMaya"],
+      ],
       projectsTitle: "Proyectos destacados",
       sudo: [["🔒 Buen intento. Aquí el único con permisos de root es Mariano 😄"]],
       hire: [["🚀 ¡Excelente decisión! ", link("Escríbeme por WhatsApp", WHATSAPP)]],
@@ -114,9 +128,10 @@
       notFound: (cmd) => [[`Command not found: ${cmd}. Type `, hl("help"), "."]],
       loading: "Loading projects…",
       loadError: "Couldn't load the projects. See them at:",
-      chips: ["about", "services", "projects", "skills", "contact", "cv"],
+      chips: ["now", "about", "experience", "skills", "projects", "contact", "cv"],
       help: [
         [hl("Available commands:")],
+        ["  now           ", dim("my current role")],
         ["  about         ", dim("who I am")],
         ["  services      ", dim("what I can do for your business")],
         ["  projects      ", dim("my latest projects")],
@@ -129,12 +144,13 @@
       ],
       about: [
         [hl("Mariano Roberto Rac Noguera")],
-        ["🎓 Systems Engineering student — USAC (7th semester)"],
-        ["💼 Freelance developer & sales agent with ", link("TechnoMaya", "https://technomaya.dev/")],
-        ["🤝 Mentor — The Church of Jesus Christ of Latter-day Saints"],
+        ["📊 Cloud Data Analyst at IntouchCX ", dim("(since December 11, 2026)")],
+        ["🎓 Computer Science & Systems Engineering student — USAC (8th semester)"],
+        ["💼 Freelance developer with ", link("TechnoMaya", "https://technomaya.dev/")],
+        ["🗄️ SQL · NoSQL · BigQuery · GCP · BI · Looker · Tableau · Big Data"],
         ["🌎 Native Spanish · Advanced English (B2–C1) · Intermediate Miskitu"],
         ["🏅 Academic excellence award — USAC (twice)"],
-        [dim("I love learning from every team and turning ideas into software that works.")],
+        [dim("I turn data into decisions, and I also build full-stack software.")],
       ],
       services: [
         [hl("Services")],
@@ -150,14 +166,17 @@
       ],
       experience: [
         [hl("Experience")],
-        ["2026 — now   Freelance Developer & Sales Agent · TechnoMaya"],
-        ["2026 — now   Mentor · The Church of Jesus Christ of Latter-day Saints"],
-        ["2024 — 2026  Executive Assistant, Team Lead & Volunteer Mentor"],
-        [dim("             led operations for 150+ collaborators")],
-        ["2023         Math & Physics Educator · El Castaño Bilingual School"],
+        [hl("Dec 2026 — now"), "  Cloud Data Analyst · IntouchCX  ", dim("← current role")],
+        ["Mar 2026 — now  Freelance Developer & Sales Agent · TechnoMaya"],
+        ["May — Dec 2026  Mentor · The Church of Jesus Christ of Latter-day Saints"],
+        ["Mar — Jul 2026  Math & Physics Educator · Colegio Bilingüe El Castaño"],
+        [dim("                also January to October 2023")],
+        ["2024 — 2026     Executive Assistant, Team Lead & Volunteer Mentor"],
+        [dim("                led 150+ collaborators and boosted performance with KPIs")],
       ],
       skills: [
         [hl("Skills")],
+        ["Data & BI  ", hl("SQL · NoSQL · data analysis · BI · BigQuery · GCP · Looker · Tableau · Big Data")],
         ["Languages  ", dim("Python · Java · Go · Rust · C · C++ · JavaScript/TypeScript · PHP · x86")],
         ["Web        ", dim("HTML & CSS · React · Angular · Express · Tailwind")],
         ["Data       ", dim("SQL · SQL Server · triggers · views · PostgreSQL · MongoDB · Oracle")],
@@ -175,6 +194,15 @@
       cv: [
         ["📄 ", link("Download my CV (PDF)", ROOT + "assets/cv/CV_Mariano_Rac_EN_Foto.pdf")],
         ["🤖 ", link("ATS résumé (PDF)", ROOT + "assets/cv/CV_Mariano_Rac_EN_ATS.pdf")],
+      ],
+      now: [
+        [hl("Right now")],
+        ["📊 Cloud Data Analyst · ", hl("IntouchCX"), dim("  (since December 11, 2026, remote)")],
+        ["   I analyze data on Google Cloud: SQL in BigQuery, BI models"],
+        ["   and Looker and Tableau dashboards for operational decisions."],
+        [dim("   Stack: SQL · NoSQL · BigQuery · GCP · Looker · Tableau · Big Data")],
+        ["🎓 8th semester of Computer Science & Systems Engineering — USAC"],
+        ["💼 Freelance projects with TechnoMaya"],
       ],
       projectsTitle: "Featured projects",
       sudo: [["🔒 Nice try. Only Mariano has root access here 😄"]],
@@ -195,6 +223,7 @@
     limpiar: "clear", clear: "clear", cls: "clear",
     salir: "exit", exit: "exit", quit: "exit",
     sudo: "sudo", contratar: "hire", hire: "hire",
+    ahora: "now", now: "now", trabajo: "now", job: "now", empleo: "now", intouch: "now", intouchcx: "now",
   };
 
   /* ---------------- Salida ---------------- */
@@ -278,7 +307,7 @@
       case "projects":
         printProjects();
         return;
-      case "help": case "about": case "services": case "experience":
+      case "help": case "about": case "services": case "experience": case "now":
       case "skills": case "contact": case "cv": case "sudo": case "hire":
         printBlock(t[key]);
         return;

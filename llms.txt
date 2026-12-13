@@ -1,0 +1,24 @@
+# Mariano Roberto Rac Noguera
+
+> Cloud Data Analyst at IntouchCX (since December 11, 2026, remote) and 8th-semester Computer Science and Systems Engineering student at Universidad de San Carlos de Guatemala (USAC). Based in Mixco, Guatemala. Spanish (native), English (advanced, B2–C1).
+
+## Current role
+- Cloud Data Analyst — IntouchCX (Intouch CX Innovative Contact Solutions), December 2026 – present.
+- Main experience: SQL, NoSQL, data analysis, business intelligence (BI), Looker / Looker Studio, Tableau, Big Data, BigQuery and Google Cloud Platform (GCP).
+
+## Experience
+- Cloud Data Analyst — IntouchCX — Dec 2026 – present
+- Freelance Developer & Sales Agent — TechnoMaya — Mar 2026 – present
+- Mentor — The Church of Jesus Christ of Latter-day Saints — May 2026 – Dec 2026
+- Math & Physics Educator — Colegio Bilingüe El Castaño — Mar 2026 – Jul 2026 (also Jan 2023 – Oct 2023)
+- Executive Assistant, Team Lead & Volunteer Mentor — The Church of Jesus Christ of Latter-day Saints — Jan 2024 – Feb 2026: led operations for a team of 150+ collaborators and boosted their performance through key performance indicators (KPIs)
+
+## Other skills
+Full-stack software (React, Angular, Node.js/Express, FastAPI), Kubernetes on Google Cloud (GKE), Docker, Rust, Go, Linux kernel modules and eBPF, computer networks (OSPF, EIGRP, HSRP, VLANs).
+
+## Links
+- [Portfolio (Spanish)](https://akamariano.github.io/)
+- [Portfolio (English)](https://akamariano.github.io/en/)
+- [LinkedIn](https://www.linkedin.com/in/mariano-roberto-rac-noguera-ab4b123b3/)
+- [GitHub](https://github.com/akamariano)
+- [Services](https://akamariano.github.io/servicios.html)

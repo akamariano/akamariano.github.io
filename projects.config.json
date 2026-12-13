@@ -23,8 +23,7 @@
     "P1_MIAC_202101149",
     "P2_OLCA_202101149",
     "202101149_LAB_SO1_1S2026",
-    "Redes1_2S_2026_202101149",
-    "workforce-hours-analytics"
+    "Redes1_2S_2026_202101149"
   ],
   "extra": [
     {
@@ -62,6 +61,7 @@
     "piletazo",
     "workforce-hours-analytics",
     "super-estrella-bd1",
+    "inark",
     "so1-mumnk8s",
     "Proyecto3_Redes1_2S_2026_202101149",
     "centro-jas-naranjo",
@@ -103,7 +103,8 @@
     "workforce-hours-analytics": [
       "datos",
       "infra"
-    ]
+    ],
+    "inark": "software"
   },
   "extraTech": {
     "piletazo": [
@@ -197,6 +198,13 @@
       "SQL",
       "DuckDB",
       "Python"
+    ],
+    "inark": [
+      "Astro",
+      "React",
+      "Three.js",
+      "TypeScript",
+      "Vercel"
     ]
   },
   "demoUrl": {
@@ -204,7 +212,8 @@
     "super-estrella-bd1": "https://akamariano.github.io/super-estrella-bd1/",
     "EDD_1S2023_PY_202101149": "demos/edd-estructuras/index.html",
     "centro-jas-naranjo": "https://akamariano.github.io/centro-jas-naranjo/",
-    "workforce-hours-analytics": "demos/workforce-analytics/"
+    "workforce-hours-analytics": "demos/workforce-analytics/",
+    "inark": "https://inark.vercel.app/"
   },
   "howTo": {
     "piletazo": {
@@ -250,6 +259,10 @@
     "workforce-hours-analytics": {
       "es": "Abre el demo y cambia «Medianoche en» de Local del agente a UTC: las horas totales no se mueven, pero las horas por agente-día bajan y el turno de ejemplo se parte en dos días. En el repo: pip install -r requirements.txt, python generator/generate.py y python pipeline/run.py.",
       "en": "Open the demo and switch “Midnight in” from Agent local to UTC: total hours stay put, hours per agent-day drop and the sample shift splits across two days. In the repo: pip install -r requirements.txt, python generator/generate.py and python pipeline/run.py."
+    },
+    "inark": {
+      "es": "Abre el sitio, desliza para pasar del plano al render y a la obra real, y arrastra la maqueta para girarla.",
+      "en": "Open the site, scroll to go from blueprint to render to the real build, and drag the model to rotate it."
     }
   },
   "screenshot": {
@@ -267,7 +280,8 @@
     "redes-smartcity": "assets/img/projects/redes-smartcity.webp",
     "redes-cayala": "assets/img/projects/redes-cayala.webp",
     "redes-cableado": "assets/img/projects/redes-cableado.webp",
-    "workforce-hours-analytics": "assets/img/projects/workforce-analytics.webp"
+    "workforce-hours-analytics": "assets/img/projects/workforce-analytics.webp",
+    "inark": "assets/img/projects/inark.webp"
   },
   "titles": {
     "piletazo": {
@@ -337,6 +351,10 @@
     "workforce-hours-analytics": {
       "es": "Horas de trabajo por agente: BigQuery + Looker Studio",
       "en": "Workforce hours analytics: BigQuery + Looker Studio"
+    },
+    "inark": {
+      "es": "INARK: sitio web de una constructora en Guatemala",
+      "en": "INARK: website for a construction company in Guatemala"
     }
   },
   "descriptions": {
@@ -407,6 +425,10 @@
     "workforce-hours-analytics": {
       "es": "Caso de estudio de analista de datos en la nube. Lo construí primero en BigQuery con un dashboard de 7 páginas en Looker Studio sobre datos reales de una empresa; como esa información es sensible, publiqué esta versión aparte con datos sintéticos y el mismo SQL. Carga en capas (raw, staging, core), limpieza de duplicados y filas rotas, esquema estrella particionado y una consulta por fases (CTE) que corta cada turno en la medianoche de la zona horaria que elijas, con horario de verano incluido. Corre completo en local con DuckDB y se valida solo: las horas cortadas suman lo mismo en cada zona.",
       "en": "Cloud data analyst case study. I first built it in BigQuery with a 7-page Looker Studio dashboard on a company's real data; since that information is sensitive, I published this separate version on synthetic data with the same SQL. Layered load (raw, staging, core), cleaning of duplicates and broken rows, a partitioned star schema and a phased CTE query that cuts every shift at midnight in whichever timezone you pick, daylight saving included. It runs end to end locally with DuckDB and checks itself: split hours add up to the same total in every zone."
+    },
+    "inark": {
+      "es": "Sitio web en producción para INARK Ingeniería Arquitectónica, una constructora guatemalteca con 26 años de obra. La portada cuenta su proceso en tres pasos (plano, render y obra real) con una maqueta 3D que se puede girar, y presenta sus seis líneas de servicio, obras reales, preguntas frecuentes y cotización directa por WhatsApp. Hecho con Astro, React y Three.js, optimizado para SEO local y publicado en Vercel. Trabajo para un cliente: el código es privado.",
+      "en": "Live website for INARK Ingeniería Arquitectónica, a Guatemalan construction company with 26 years of work. The home page tells its process in three steps (blueprint, render and real build) with a 3D model you can rotate, and presents its six service lines, real projects, FAQs and direct quotes over WhatsApp. Built with Astro, React and Three.js, optimized for local SEO and deployed on Vercel. Client work: the code is private."
     }
   },
   "featured": {
@@ -527,6 +549,24 @@
         "Advanced SQL",
         "Synthetic data"
       ]
+    },
+    "inark": {
+      "es": [
+        "Cliente real",
+        "En producción",
+        "Maqueta 3D",
+        "SEO local",
+        "Astro",
+        "React"
+      ],
+      "en": [
+        "Real client",
+        "Live in production",
+        "3D model",
+        "Local SEO",
+        "Astro",
+        "React"
+      ]
     }
   },
   "window": {
@@ -565,11 +605,22 @@
     "workforce-hours-analytics": {
       "kind": "browser",
       "title": "akamariano.github.io/demos/workforce-analytics"
+    },
+    "inark": {
+      "kind": "browser",
+      "title": "inark.vercel.app"
     }
   },
   "caseStudy": {
     "super-estrella-bd1": "caso-super-estrella.html",
     "so1-mumnk8s": "caso-mumnk8s.html",
     "Proyecto3_Redes1_2S_2026_202101149": "caso-bantech.html"
-  }
+  },
+  "standalone": [
+    {
+      "id": "inark",
+      "url": "https://inark.vercel.app/",
+      "updatedAt": "2026-12-01T00:00:00Z"
+    }
+  ]
 }

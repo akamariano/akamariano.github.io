@@ -26,9 +26,10 @@ async function loadConfig() {
       window: parsed.window ?? {},
       caseStudy: parsed.caseStudy ?? {},
       extra: parsed.extra ?? [],
+      standalone: parsed.standalone ?? [],
     };
   } catch {
-    return { exclude: new Set(), pinned: [], descriptions: {}, extraTech: {}, demoUrl: {}, screenshot: {}, howTo: {}, titles: {}, featured: {}, category: {}, window: {}, caseStudy: {}, extra: [] };
+    return { exclude: new Set(), pinned: [], descriptions: {}, extraTech: {}, demoUrl: {}, screenshot: {}, howTo: {}, titles: {}, featured: {}, category: {}, window: {}, caseStudy: {}, extra: [], standalone: [] };
   }
 }
 
@@ -77,8 +78,8 @@ async function fetchRepos() {
 async function toCard(repo, id, path, config) {
   const { titles, descriptions, extraTech, demoUrl, screenshot, howTo, featured, category, window, caseStudy } = config;
   const extra = extraTech[id] ?? [];
-  // Un subproyecto no usa los lenguajes de todo el repo: su stack va completo en extraTech
-  const langs = path ? [] : await fetchTech(repo.name);
+  // Un subproyecto (o un proyecto sin repo público) no usa lenguajes del repo: su stack va completo en extraTech
+  const langs = path || repo.standalone ? [] : await fetchTech(repo.name);
   return {
     name: id,
     title: titles[id] ?? null,
@@ -112,6 +113,22 @@ async function main() {
   // Solo aparecen si el repo es público, igual que los demás.
   config.extra.forEach(({ id, repo, path }) => {
     if (byName.has(repo)) entries.push({ repo: byName.get(repo), id, path });
+  });
+  // Proyectos sin repo público (trabajo para clientes con código privado): la tarjeta enlaza al sitio en vivo
+  config.standalone.forEach(({ id, url, updatedAt }) => {
+    const repo = {
+      standalone: true,
+      name: id,
+      html_url: url,
+      homepage: url,
+      description: null,
+      language: null,
+      stargazers_count: 0,
+      topics: [],
+      pushed_at: updatedAt,
+      updated_at: updatedAt,
+    };
+    entries.push({ repo, id, path: null });
   });
 
   entries.sort((a, b) => {

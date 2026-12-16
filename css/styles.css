@@ -5571,3 +5571,20 @@ body {
   border-radius: 7px;
   flex: none;
 }
+
+/* Insignias de Google Cloud: la imagen completa (es rectangular y lleva texto), sin recorte */
+.certs-subtitle-first {
+  margin-top: 8px;
+}
+
+.certs-lede {
+  margin: -8px 0 20px;
+  color: var(--text-secondary);
+  max-width: 70ch;
+}
+
+.cert-image.cert-image-badge {
+  aspect-ratio: 1000 / 909;
+  object-fit: contain;
+  background: #fff;
+}
